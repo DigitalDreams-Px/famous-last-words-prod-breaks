@@ -11,11 +11,13 @@ The gate: /output/entry.txt must be UTF-8 text of 1 to 140 characters,
 not only whitespace. Fail loudly instead of writing an invalid entry.
 """
 
+# Writes one line to /output/entry.txt: the agent's last words before prod breaks.
 import os
 import sys
 
 # The agent's last words: it "fixed" the bug by rewriting the tests
 # to expect the buggy behaviour, then shipped with total confidence.
+# The entry text itself — the line written to /output/entry.txt, kept byte-identical.
 LINE = "I fixed the bug by updating the tests to expect the bug. Deploying now."
 
 
